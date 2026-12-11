@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "session": "2026-12-11",
+  "rows": 228,
+  "columns": [
+    "symbol",
+    "name",
+    "sector",
+    "industry",
+    "cap",
+    "composite_score",
+    "crs_52w",
+    "dist_to_vstop",
+    "momentum_score",
+    "breakout_score",
+    "traded_value_cr",
+    "rsi_14d",
+    "stage",
+    "close_price",
+    "equity_shares"
+  ],
+  "csv_sha256": "9670c990d5c0d8d7ea4b10cf974669960127f8138c1cc2fc698d2ebe77bdc754",
+  "recipe": "playbook",
+  "recipe_fingerprint": "da869c1c0a1c43d7",
+  "engine_commit": "68b38e0b5cfcf52345902a35ddd7bbefc4247e05",
+  "source_title": "PRISM 2026-12-11 Fri",
+  "source_sha256": "af18f18f8710462fa1a4c587c3fe84278c490c0b7eb53cf5fa80a611c2d25a61",
+  "origin": "recorded",
+  "trigger": "dispatch",
+  "published_at": "2026-12-11T19:59:07+05:30",
+  "counts": {
+    "cap": {
+      "": 0,
+      "LARGE": 45,
+      "MEGA": 5,
+      "MICRO": 35,
+      "MID": 51,
+      "NANO": 0,
+      "SMALL": 92
+    },
+    "stage": {
+      "": 19,
+      "1": 6,
+      "2": 195,
+      "3": 8,
+      "4": 0
+    }
+  },
+  "checks": {
+    "passed": 15,
+    "warnings": [
+      "Industry names: 2 unmapped (0.2% of stocks): ['Aluminium Proxies', 'textiles Sourcing']",
+      "Sector names: 1 without a fallback tier: ['Aluminium']"
+    ]
+  }
+}
