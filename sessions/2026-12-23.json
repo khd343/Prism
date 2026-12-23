@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "session": "2026-12-23",
+  "rows": 224,
+  "columns": [
+    "symbol",
+    "name",
+    "sector",
+    "industry",
+    "cap",
+    "composite_score",
+    "crs_52w",
+    "dist_to_vstop",
+    "momentum_score",
+    "breakout_score",
+    "traded_value_cr",
+    "rsi_14d",
+    "stage",
+    "close_price",
+    "equity_shares"
+  ],
+  "csv_sha256": "de0ab4e6bbc68f263999ef1fcaca4c8a3357dd3f24c20d3fe99cc9b3149511ad",
+  "recipe": "playbook",
+  "recipe_fingerprint": "da869c1c0a1c43d7",
+  "engine_commit": "68b38e0b5cfcf52345902a35ddd7bbefc4247e05",
+  "source_title": "PRISM 2026-12-23 Wed",
+  "source_sha256": "265790db28e2232e2d11f28b846dbb49d189e1431cbf7974f6171a07f6d00dea",
+  "origin": "recorded",
+  "trigger": "dispatch",
+  "published_at": "2026-12-23T19:24:08+05:30",
+  "counts": {
+    "cap": {
+      "": 0,
+      "LARGE": 48,
+      "MEGA": 4,
+      "MICRO": 37,
+      "MID": 58,
+      "NANO": 0,
+      "SMALL": 77
+    },
+    "stage": {
+      "": 19,
+      "1": 4,
+      "2": 186,
+      "3": 13,
+      "4": 2
+    }
+  },
+  "checks": {
+    "passed": 15,
+    "warnings": [
+      "Industry names: 12 unmapped (0.7% of stocks): ['Aluminium Proxies', 'Cables - Telephone', 'Computers - Software - Medium / Small', 'Engineering - Heavy - General - Medium / Small', 'Engineering - Light - General - Medium / Small', 'Fire - Protection Equipment', 'Graphite Electrode', 'Miscellaneous - Medium / Small']",
+      "Sector names: 1 without a fallback tier: ['Aluminium']"
+    ]
+  }
+}
